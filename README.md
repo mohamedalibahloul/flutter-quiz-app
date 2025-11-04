@@ -45,3 +45,11 @@ UI design in Flutter
 Make sure you have Flutter installed:
 flutter pub get
 flutter run
+
+<img width="300"  alt="Screenshot_1761245024" src="https://github.com/user-attachments/assets/aae531ca-8554-43aa-a2a0-d15213960e68" />
+
+<img width="300"  alt="Screenshot_1761245033" src="https://github.com/user-attachments/assets/a889546e-1c25-4e8d-b651-dce5cfac9a33" />
+
+<img width="300"  alt="Screenshot_1761245121" src="https://github.com/user-attachments/assets/470fe3af-5fef-4c07-bb1e-eb2abb4959d4" />
+
+
